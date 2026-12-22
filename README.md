@@ -1,314 +1,125 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+  <img alt="Sudhir Kumar, full-stack engineer (AI and platform). 6+ years building ONESAZ, 7,000+ production commits across 16 repositories." src="assets/banner-light.svg" width="100%">
+</picture>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=2800&pause=2000&color=FF6B6B&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B+I'm+Sudhir+Kumar;Full+Stack+Developer+%F0%9F%9A%80;MERN+Stack+Specialist+%E2%9A%A1;Cloud+%26+Blockchain+Enthusiast+%F0%9F%8C%90" alt="Typing SVG" />
-
-### Full Stack Developer | MERN Stack Specialist | Cloud Enthusiast
-
-<p>
-  <a href="https://github.com/sudhir-kumar-au3">
-    <img src="https://img.shields.io/github/followers/sudhir-kumar-au3?label=Follow&style=for-the-badge&logo=github&color=blue" alt="GitHub followers"/>
-  </a>
-  <a href="mailto:sudhir.kr23.1995@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=sudhir-kumar-au3&label=Profile%20Views&color=blueviolet&style=for-the-badge" alt="Profile views"/>
+<p align="center">
+  <a href="https://www.linkedin.com/in/sudhirkr23/"><b>LinkedIn</b></a>
+  &nbsp;·&nbsp;
+  <a href="mailto:sudhir.kr23.1995@gmail.com"><b>Email</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://sudhir-kumar-au3.github.io/watchingyou/"><b>Live project</b></a>
 </p>
 
-🚀 Building scalable web applications | ☁️ AWS Cloud Architecture | 🔗 Blockchain Explorer
+I've spent the last six years at **ONESAZ** (We Think Edu Tech), building the platform education institutes use to run exams, academics and day-to-day operations. I work end to end: product UI, Node.js services, MongoDB and DynamoDB, AWS. I take features from design through release and production support.
 
-</div>
+Most of my time now goes into AI: an assistant that works inside the product, and agent tooling that helps our engineers ship.
 
----
-
-## 📋 Table of Contents
-
-- [About Me](#-about-me)
-- [Tech Stack & Skills](#️-tech-stack--skills)
-- [Featured Projects](#-featured-projects)
-- [GitHub Stats](#-github-stats)
-- [GitHub Trophies](#-github-trophies)
-- [Activity & Contributions](#-activity--contributions)
-- [Current Focus](#-current-focus)
-- [Let's Connect](#-lets-connect)
-
----
-
-## 🎯 About Me
-
-<img align="right" alt="Coding" width="400" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif">
-
-> Passionate Full Stack Developer with a focus on creating robust, scalable solutions using modern technologies.
-
-```yaml
-name: Sudhir Kumar
-role: Full Stack Developer
-focus: MERN Stack & Cloud Architecture
-location: India
-experience: Building enterprise-grade applications
-```
-
-**What I Do:**
-- 💼 Specialized in **MERN Stack** (MongoDB, Express.js, React.js, Node.js)
-- 🌐 Building enterprise-grade applications with **TypeScript**
-- ☁️ Architecting cloud solutions with **AWS** (Lambda, DynamoDB, S3, EC2)
-- 🔗 Exploring **Blockchain** technology (Solidity, Truffle, Ganache)
-- 🐍 Leveraging **Python** for automation and backend services
-- 📱 Experience with **WhatsApp Integration** and messaging platforms
-- ⚡ Committed to clean code, API design, and optimal performance
-
-<br clear="both"/>
-
----
-
-## 🛠️ Tech Stack & Skills
-
-<details open>
-<summary><b>🎨 Frontend Development</b></summary>
-<br>
-
-![React](https://img.shields.io/badge/-React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
-![Material-UI](https://img.shields.io/badge/-Material--UI-0081CB?style=for-the-badge&logo=mui&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/-Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Vite](https://img.shields.io/badge/-Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-
-</details>
-
-<details open>
-<summary><b>⚙️ Backend Development</b></summary>
-<br>
-
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/-Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![REST API](https://img.shields.io/badge/-REST%20API-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
-
-</details>
-
-<details open>
-<summary><b>💾 Databases</b></summary>
-<br>
-
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![DynamoDB](https://img.shields.io/badge/-DynamoDB-4053D6?style=for-the-badge&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/-Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-
-</details>
-
-<details open>
-<summary><b>☁️ Cloud & DevOps</b></summary>
-<br>
-
-![AWS](https://img.shields.io/badge/-AWS-232F3E?style=for-the-badge&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Nginx](https://img.shields.io/badge/-Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-
-</details>
-
-<details open>
-<summary><b>🔗 Blockchain</b></summary>
-<br>
-
-![Solidity](https://img.shields.io/badge/-Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
-![Web3.js](https://img.shields.io/badge/-Web3.js-F16822?style=for-the-badge&logo=web3dotjs&logoColor=white)
-![Ethereum](https://img.shields.io/badge/-Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white)
-
-</details>
-
----
-
-## 🌟 Featured Projects
+## Selected work at ONESAZ
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🎨 Developer Portfolio
-[![Repo](https://img.shields.io/badge/Repo-181717?style=for-the-badge&logo=github)](https://github.com/sudhir-kumar-au3/developer-portfolio)
+#### AI companion inside the ERP
+A chat panel that works beside the app's own forms. It opens the right screen, highlights each field, reads back what was entered, and runs the final steps as code rather than through the model, so actions stay predictable.
 
-Modern, responsive portfolio website built with React and TypeScript featuring sleek UI components.
-
-**Tech Stack:** `React` `TypeScript` `Vite` `Tailwind CSS`  
-**Status:** 🟢 Active Development
+<code>Claude</code> <code>OpenAI</code> <code>Gemini</code> <code>Qdrant</code> <code>BullMQ</code>
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🤖 Enterprise Automation
-[![Repo](https://img.shields.io/badge/Repo-181717?style=for-the-badge&logo=github)](https://github.com/sudhir-kumar-au3/enterprise-automatio)
+#### Online exam platform
+Test creation, Word question-paper import, 40+ marking schemes, results, ranks and analysis for online and offline (OMR) exams. Also Practice Zone for JEE and NEET preparation.
 
-Full-stack enterprise automation platform with calendar management and workflow automation.
-
-**Tech Stack:** `TypeScript` `React` `Node.js` `Docker`  
-**Status:** 🟢 Active Development
+<code>React</code> <code>Node.js</code> <code>MongoDB</code> <code>DynamoDB</code> <code>Lambda</code>
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 💬 WhatsApp Gupshup Integration
-[![Repo](https://img.shields.io/badge/Repo-181717?style=for-the-badge&logo=github)](https://github.com/sudhir-kumar-au3/whatsapp-gupshup-integration) ![Stars](https://img.shields.io/github/stars/sudhir-kumar-au3/whatsapp-gupshup-integration?style=social)
+#### Institute ERP portal
+The admin app institutes work in every day: academics, exams, fees, attendance and reports. More than 1,600 of my commits, from data-heavy screens to payments and document generation.
 
-WhatsApp messaging integration using Gupshup API for automated communication.
-
-**Tech Stack:** `Node.js` `Express.js` `WhatsApp API`
+<code>React 19</code> <code>Vite</code> <code>MUI</code> <code>Tailwind</code> <code>Redux Toolkit</code> <code>TanStack</code>
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 📝 Gallivanters Tale
-[![Repo](https://img.shields.io/badge/Repo-181717?style=for-the-badge&logo=github)](https://github.com/sudhir-kumar-au3/Gallivanters-tale)
+#### Exam proctoring
+Screen recording that keeps running when the exam tab is in the background, tab-switch detection with evidence for invigilators, and per-institute controls.
 
-Full-featured blogging application with user authentication and content management.
+<code>React</code> <code>MediaRecorder</code> <code>Screen Capture API</code>
 
-**Tech Stack:** `MERN Stack` `REST APIs`  
-**Features:** User auth, post management, responsive design
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### Platform and reliability
+Node.js services on MongoDB, DynamoDB and Redis. Lambda functions deployed from git with per-function tests and versioned releases. OpenTelemetry tracing, CloudWatch alerts and root-cause fixes for production incidents.
+
+<code>AWS</code> <code>OpenTelemetry</code> <code>Docker</code> <code>GitHub Actions</code>
+
+</td>
+<td width="50%" valign="top">
+
+#### Engineering and AI tooling
+An MCP server that lets Claude and Cursor work with our ops tickets, an operations portal, side-by-side dev environments on any branch, and a pilot where an agent turns a ticket into a tested branch for review.
+
+<code>MCP</code> <code>Claude Code</code> <code>React</code> <code>Node.js</code>
 
 </td>
 </tr>
 </table>
 
-<details>
-<summary>📦 <b>More Projects</b></summary>
-<br>
+## How I work
 
-### 🔐 [Signup Boilerplate](https://github.com/sudhir-kumar-au3/signup-boilerplate)
-Reusable user registration and authentication template for Node.js applications.
-- **Tech:** Node.js, Mongoose, Express.js
+- **Measure before changing.** Traces, logs and a size estimate come before a fix, especially in production.
+- **Ship small and reversible.** Versioned releases from git, with checks before and after each one.
+- **Make the right path the easy one.** Tools and docs that help teammates, and AI agents, get it right by default.
 
-</details>
+## Side projects
 
----
+<a href="https://sudhir-kumar-au3.github.io/watchingyou/"><img src="assets/watchingyou.jpg" width="100%" alt="WatchingYou playing back Quick Sort, with the source line for the current step highlighted"></a>
 
-## 📊 GitHub Stats
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=sudhir-kumar-au3&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=FF6B6B&icon_color=FF6B6B&text_color=FFFFFF" alt="GitHub Stats"/>
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=sudhir-kumar-au3&theme=radical&hide_border=true&background=0D1117&stroke=FF6B6B&ring=FF6B6B&fire=FF6B6B&currStreakLabel=FF6B6B" alt="GitHub Streak"/>
-</div>
+#### [WatchingYou](https://github.com/sudhir-kumar-au3/watchingyou) &nbsp;·&nbsp; [live demo](https://sudhir-kumar-au3.github.io/watchingyou/)
+An algorithm visualizer with deterministic, reversible playback. Scrub through 45+ algorithms (sorting, graphs, trees, dynamic programming) with the source kept in sync, or step through your own JavaScript in a built-in interpreter.
 
-<div align="center">
-  <img width="70%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sudhir-kumar-au3&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=FF6B6B&text_color=FFFFFF&langs_count=10" alt="Top Languages"/>
-</div>
+<code>React</code> <code>TypeScript</code> <code>Zustand</code> <code>Framer Motion</code>
 
----
+</td>
+<td width="50%" valign="top">
 
-## 🏆 GitHub Trophies
+#### <img src="assets/workbench-icon.svg" width="20" alt=""> [Worktree Workbench](https://github.com/sudhir-kumar-au3/workbench)
+A desktop app that bundles one feature's git worktrees across many repos (frontend, backend, infra) under a single branch, with per-worktree commands, a diff viewer, commit and push, and a ⌘K palette.
 
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=sudhir-kumar-au3&theme=radical&no-frame=true&no-bg=true&row=1&column=7" alt="GitHub Trophies"/>
-</div>
+<code>Electron</code> <code>Node.js</code>
 
----
+</td>
+</tr>
+</table>
 
-## 📈 Activity & Contributions
+## Stack
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sudhir-kumar-au3&theme=react-dark&hide_border=true&area=true&bg_color=0D1117&color=FF6B6B&line=FF6B6B&point=FFFFFF" alt="Contribution Graph"/>
-</div>
-
-### 🎯 Contribution Highlights
-
-<div align="center">
-
-| 🔨 Repositories | 💡 Contributions | 🎯 Projects | 🌱 Learning |
-|:---------------:|:---------------:|:----------:|:----------:|
-| **35+** | **Active** | **Multiple** | **Daily** |
-
-</div>
-
-- ✨ **35+ Repositories** showcasing diverse projects and skills
-- 💡 **Active Contributor** in full-stack development
-- 🎯 **Problem Solver** with multiple assignment challenges completed
-- 🌱 **Continuous Learner** exploring new technologies and best practices
-
----
-
-## 🚀 Current Focus
-
-```typescript
-interface DeveloperProfile {
-  currentlyWorking: string[];
-  learning: string[];
-  lookingToCollaborate: string[];
-  askMeAbout: string[];
-}
-
-const sudhirKumar: DeveloperProfile = {
-  currentlyWorking: [
-    "🏢 Building enterprise automation solutions",
-    "💼 Developing modern portfolio applications",
-    "☁️ Exploring advanced AWS services"
-  ],
-  learning: [
-    "📘 Advanced TypeScript patterns",
-    "⛓️ Blockchain development (Solidity)",
-    "🐍 Python automation and scripting",
-    "🏗️ Cloud-native architectures",
-    "🔐 Security best practices"
-  ],
-  lookingToCollaborate: [
-    "🌟 Open source projects",
-    "🚀 Full-stack applications",
-    "☁️ Cloud-based solutions",
-    "🔗 Blockchain initiatives"
-  ],
-  askMeAbout: [
-    "MERN Stack", "AWS", "TypeScript", 
-    "REST APIs", "Docker", "Blockchain"
-  ]
-};
-```
-
-<div align="center">
-
-### 💼 Open for Opportunities
-
-✅ Full-time positions  
-✅ Freelance projects  
-✅ Open source collaboration  
-✅ Technical consulting
-
-</div>
-
----
-
-## 📫 Let's Connect
-
-<div align="center">
-
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sudhir.kr23.1995@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sudhir-kumar-au3)
-
-<!-- Add your LinkedIn and Portfolio URLs when available
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF6B6B?style=for-the-badge&logo=googlechrome&logoColor=white)](YOUR_PORTFOLIO_URL)
--->
-
-</div>
-
----
-
-<div align="center">
-
-### 💡 "Building the future, one commit at a time" 💡
-
-<!-- Add your Buy Me A Coffee URL when available
-[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](YOUR_BUY_ME_A_COFFEE_URL)
--->
+<table>
+<tr><td><b>Frontend</b></td><td>React, TypeScript, Vite, Redux Toolkit, TanStack Query and Table, MUI, Tailwind</td></tr>
+<tr><td><b>Backend</b></td><td>Node.js, Express, REST, WebSockets, BullMQ</td></tr>
+<tr><td><b>Data</b></td><td>MongoDB, DynamoDB, Redis, Qdrant</td></tr>
+<tr><td><b>Cloud</b></td><td>AWS (Lambda, S3, SQS, Step Functions, EventBridge, CloudFront, SES), Docker, GitHub Actions</td></tr>
+<tr><td><b>AI</b></td><td>Claude, OpenAI and Gemini APIs, MCP servers, retrieval with vector search</td></tr>
+<tr><td><b>Observability</b></td><td>OpenTelemetry, CloudWatch</td></tr>
+</table>
 
 <br>
 
-**⭐ If you find my work interesting, consider following or starring my repositories! ⭐**
-
-<img src="https://raw.githubusercontent.com/Trilokia/Trilokia/379277808c61ef204768a61bbc5d25bc7798ccf1/bottom_header.svg" />
-
-</div>
+<p align="center">
+  Open to full-time roles, freelance projects and consulting.<br>
+  The fastest way to reach me is <a href="mailto:sudhir.kr23.1995@gmail.com">email</a>.
+</p>
