@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="300" viewBox="0 0 480 300" role="img" aria-labelledby="title desc">
+  <title id="title">Sudhir Kumar, full-stack engineer (AI and platform)</title>
+  <desc id="desc">Builds the exam platform, institute ERP and AI companion behind ONESAZ. 6+ years shipping ONESAZ, 7,000+ commits shipped, 16 production repositories.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1020"/><stop offset="1" stop-color="#131B34"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#6E7CFF" stop-opacity="0.28"/><stop offset="1" stop-color="#6E7CFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.12"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#FFFFFF" fill-opacity="0.07"/>
+    </pattern>
+    <clipPath id="card"><rect x="0.5" y="0.5" width="479" height="299" rx="20"/></clipPath>
+    <style>text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; }</style>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="480" height="300" fill="url(#bg)"/>
+    <rect x="300" y="0" width="180" height="300" fill="url(#dots)"/>
+    <circle cx="393.59999999999997" cy="40" r="158.4" fill="url(#glowA)"/>
+    <circle cx="470.4" cy="300" r="124.80000000000001" fill="url(#glowB)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="479" height="299" rx="20" fill="none" stroke="#25304D"/>
+
+  <text x="28" y="54" font-size="13.5" font-weight="600" letter-spacing="2" fill="#9AA8FF">FULL-STACK ENGINEER · AI &amp; PLATFORM</text>
+  <text x="26" y="104" font-size="44" font-weight="700" letter-spacing="-1" fill="#F1F5F9">Sudhir Kumar</text>
+  <text x="28" y="140" font-size="17" fill="#A3AEC6">Building the exam platform, institute ERP</text>
+  <text x="28" y="163" font-size="17" fill="#A3AEC6">and AI companion behind ONESAZ.</text>
+  
+  <rect x="28" y="190" width="132" height="84" rx="12" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.1"/>
+  <text x="41" y="229.48" font-size="23" font-weight="700" letter-spacing="-0.4" fill="#F8FAFC">6+ years</text>
+  <text x="41" y="253.84" font-size="13" fill="#8B96AE">shipping ONESAZ</text>
+  <rect x="174" y="190" width="132" height="84" rx="12" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.1"/>
+  <text x="187" y="229.48" font-size="23" font-weight="700" letter-spacing="-0.4" fill="#F8FAFC">7,000+</text>
+  <text x="187" y="253.84" font-size="13" fill="#8B96AE">commits shipped</text>
+  <rect x="320" y="190" width="132" height="84" rx="12" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.1"/>
+  <text x="333" y="229.48" font-size="23" font-weight="700" letter-spacing="-0.4" fill="#F8FAFC">16</text>
+  <text x="333" y="253.84" font-size="13" fill="#8B96AE">production repos</text>
+</svg>

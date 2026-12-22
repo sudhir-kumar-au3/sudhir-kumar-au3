@@ -1,7 +1,8 @@
 <picture>
+  <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/banner-compact-dark.svg">
+  <source media="(max-width: 767px)" srcset="assets/banner-compact-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img alt="Sudhir Kumar, full-stack engineer (AI and platform). 6+ years building ONESAZ, 7,000+ production commits across 16 repositories." src="assets/banner-light.svg" width="100%">
+  <img alt="Sudhir Kumar, full-stack engineer (AI and platform). 6+ years building ONESAZ, 7,000+ commits shipped across 16 production repositories." src="assets/banner-light.svg" width="100%">
 </picture>
 
 <p align="center">
@@ -12,46 +13,43 @@
   <a href="https://sudhir-kumar-au3.github.io/watchingyou/"><b>Live project</b></a>
 </p>
 
-I've spent the last six years at **ONESAZ** (We Think Edu Tech), building the platform education institutes use to run exams, academics and day-to-day operations. I work end to end: product UI, Node.js services, MongoDB and DynamoDB, AWS. I take features from design through release and production support.
+Six years at **ONESAZ** (We Think Edu Tech), building the platform education institutes use to run exams, academics and daily operations. I work end to end, from product UI and Node.js services to MongoDB, DynamoDB and AWS, and own features from design through release and production support.
 
-Most of my time now goes into AI: an assistant that works inside the product, and agent tooling that helps our engineers ship.
+These days most of my time goes into AI: an assistant inside the product, and agent tooling that helps our engineers ship.
 
 ## Selected work at ONESAZ
+
+### AI companion inside the ERP
+
+A chat panel that works beside the ERP's own forms. The model understands the request; code makes the change, so every save is predictable.
+
+<picture>
+  <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/companion-flow-tall-dark.svg">
+  <source media="(max-width: 767px)" srcset="assets/companion-flow-tall-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/companion-flow-dark.svg">
+  <img alt="How the AI companion works. 1, Ask: a teacher types what they want to do. 2, Route: a vector-search router opens the right screen beside the chat. 3, Guide: chat points at each field, reads back what was entered and offers tappable choices. 4, Finish: saving runs as code, not through the model, once the user confirms." src="assets/companion-flow-light.svg" width="100%">
+</picture>
+
+<code>Claude</code> <code>OpenAI</code> <code>Gemini</code> <code>Qdrant</code> <code>BullMQ</code>
+
+<br>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-#### AI companion inside the ERP
-A chat panel that works beside the app's own forms. It opens the right screen, highlights each field, reads back what was entered, and runs the final steps as code rather than through the model, so actions stay predictable.
+#### Exams and proctoring
+Authoring, Word paper import, 40+ marking schemes, ranks and analysis for online and OMR exams, with screen-recorded proctoring.
 
-<code>Claude</code> <code>OpenAI</code> <code>Gemini</code> <code>Qdrant</code> <code>BullMQ</code>
-
-</td>
-<td width="50%" valign="top">
-
-#### Online exam platform
-Test creation, Word question-paper import, 40+ marking schemes, results, ranks and analysis for online and offline (OMR) exams. Also Practice Zone for JEE and NEET preparation.
-
-<code>React</code> <code>Node.js</code> <code>MongoDB</code> <code>DynamoDB</code> <code>Lambda</code>
+<code>React</code> <code>Node.js</code> <code>MongoDB</code> <code>DynamoDB</code>
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 #### Institute ERP portal
-The admin app institutes work in every day: academics, exams, fees, attendance and reports. More than 1,600 of my commits, from data-heavy screens to payments and document generation.
+The admin app institutes use daily for academics, exams, fees, attendance and reports. 1,600+ of my commits.
 
-<code>React 19</code> <code>Vite</code> <code>MUI</code> <code>Tailwind</code> <code>Redux Toolkit</code> <code>TanStack</code>
-
-</td>
-<td width="50%" valign="top">
-
-#### Exam proctoring
-Screen recording that keeps running when the exam tab is in the background, tab-switch detection with evidence for invigilators, and per-institute controls.
-
-<code>React</code> <code>MediaRecorder</code> <code>Screen Capture API</code>
+<code>React 19</code> <code>Vite</code> <code>MUI</code> <code>TanStack</code>
 
 </td>
 </tr>
@@ -59,17 +57,17 @@ Screen recording that keeps running when the exam tab is in the background, tab-
 <td width="50%" valign="top">
 
 #### Platform and reliability
-Node.js services on MongoDB, DynamoDB and Redis. Lambda functions deployed from git with per-function tests and versioned releases. OpenTelemetry tracing, CloudWatch alerts and root-cause fixes for production incidents.
+Node.js services on MongoDB, DynamoDB and Redis. Lambdas deployed from git with tests. Tracing and root-cause incident fixes.
 
-<code>AWS</code> <code>OpenTelemetry</code> <code>Docker</code> <code>GitHub Actions</code>
+<code>AWS</code> <code>OpenTelemetry</code> <code>Docker</code>
 
 </td>
 <td width="50%" valign="top">
 
 #### Engineering and AI tooling
-An MCP server that lets Claude and Cursor work with our ops tickets, an operations portal, side-by-side dev environments on any branch, and a pilot where an agent turns a ticket into a tested branch for review.
+An MCP server that gives Claude and Cursor our ops tickets, per-branch dev environments, and an agent pilot that turns tickets into tested branches.
 
-<code>MCP</code> <code>Claude Code</code> <code>React</code> <code>Node.js</code>
+<code>MCP</code> <code>Claude Code</code> <code>Node.js</code>
 
 </td>
 </tr>
@@ -83,22 +81,28 @@ An MCP server that lets Claude and Cursor work with our ops tickets, an operatio
 
 ## Side projects
 
-<a href="https://sudhir-kumar-au3.github.io/watchingyou/"><img src="assets/watchingyou.jpg" width="100%" alt="WatchingYou playing back Quick Sort, with the source line for the current step highlighted"></a>
-
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="36%" valign="top">
+<a href="https://sudhir-kumar-au3.github.io/watchingyou/"><img src="assets/watchingyou.jpg" width="100%" alt="WatchingYou playing back Quick Sort, with the source line for the current step highlighted"></a>
+</td>
+<td valign="top">
 
 #### [WatchingYou](https://github.com/sudhir-kumar-au3/watchingyou) &nbsp;·&nbsp; [live demo](https://sudhir-kumar-au3.github.io/watchingyou/)
-An algorithm visualizer with deterministic, reversible playback. Scrub through 45+ algorithms (sorting, graphs, trees, dynamic programming) with the source kept in sync, or step through your own JavaScript in a built-in interpreter.
+Algorithm visualizer with reversible playback: 45+ algorithms with the source in sync, plus a step-through JavaScript interpreter.
 
-<code>React</code> <code>TypeScript</code> <code>Zustand</code> <code>Framer Motion</code>
+<code>React</code> <code>TypeScript</code> <code>Zustand</code>
 
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td width="36%" valign="middle" align="center">
+<a href="https://github.com/sudhir-kumar-au3/workbench"><img src="assets/workbench-icon.svg" width="88" alt="Worktree Workbench icon"></a>
+</td>
+<td valign="top">
 
-#### <img src="assets/workbench-icon.svg" width="20" alt=""> [Worktree Workbench](https://github.com/sudhir-kumar-au3/workbench)
-A desktop app that bundles one feature's git worktrees across many repos (frontend, backend, infra) under a single branch, with per-worktree commands, a diff viewer, commit and push, and a ⌘K palette.
+#### [Worktree Workbench](https://github.com/sudhir-kumar-au3/workbench)
+Desktop app that keeps one feature's git worktrees across many repos under a single branch, with a diff viewer and ⌘K palette.
 
 <code>Electron</code> <code>Node.js</code>
 
@@ -106,7 +110,9 @@ A desktop app that bundles one feature's git worktrees across many repos (fronte
 </tr>
 </table>
 
-## Stack
+<details>
+<summary><b>Full stack</b></summary>
+<br>
 
 <table>
 <tr><td><b>Frontend</b></td><td>React, TypeScript, Vite, Redux Toolkit, TanStack Query and Table, MUI, Tailwind</td></tr>
@@ -116,6 +122,8 @@ A desktop app that bundles one feature's git worktrees across many repos (fronte
 <tr><td><b>AI</b></td><td>Claude, OpenAI and Gemini APIs, MCP servers, retrieval with vector search</td></tr>
 <tr><td><b>Observability</b></td><td>OpenTelemetry, CloudWatch</td></tr>
 </table>
+
+</details>
 
 <br>
 
