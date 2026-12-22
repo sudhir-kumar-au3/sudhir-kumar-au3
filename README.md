@@ -5,7 +5,7 @@
 </picture>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sudhirkr23/"><b>LinkedIn</b></a>
+  <a href="https://www.linkedin.com/in/sudhir-kr/"><b>LinkedIn</b></a>
   &nbsp;·&nbsp;
   <a href="mailto:sudhir.kr23.1995@gmail.com"><b>Email</b></a>
   &nbsp;·&nbsp;
