@@ -96,6 +96,19 @@ Algorithm visualizer with reversible playback: 45+ algorithms with the source in
 </td>
 </tr>
 <tr>
+<td width="36%" valign="top">
+<a href="https://github.com/sudhir-kumar-au3/enterprise-automatio"><img src="assets/pulsework.jpg" width="100%" alt="Pulsework overview screen with task totals, quick actions and priority tasks"></a>
+</td>
+<td valign="top">
+
+#### [Pulsework](https://github.com/sudhir-kumar-au3/enterprise-automatio)
+Multi-tenant task platform: organizations, a drag-and-drop board, workload balancing and per-route permissions, on a TypeScript API with BullMQ workers.
+
+<code>React 19</code> <code>MongoDB</code> <code>Redis</code> <code>BullMQ</code>
+
+</td>
+</tr>
+<tr>
 <td width="36%" valign="middle" align="center">
 <a href="https://github.com/sudhir-kumar-au3/workbench"><img src="assets/workbench-icon.svg" width="88" alt="Worktree Workbench icon"></a>
 </td>
